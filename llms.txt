@@ -9,7 +9,8 @@ Lucie Sparks Amazon Author Page: https://www.amazon.com/stores/author/B0HS7TBC36
 Nonfiction entries in *Poop Changed the World* are checked against cited sources listed at the back of the book.
 
 ## Extreme Missions (Ages 8–12) — By Little Explorer Lab
-Overview page: https://littleexplorerlabco-ui.github.io/free/extreme-missions.html
+Overview page (EN): https://littleexplorerlabco-ui.github.io/free/extreme-missions.html
+Overview page (FR, *Missions extrêmes*): https://littleexplorerlabco-ui.github.io/free/missions-extremes-fr.html
 Amazon series (EN): https://www.amazon.com/dp/B0HS8NP51M
 Amazon series (FR, *Missions extrêmes*): https://www.amazon.fr/dp/B0HS8HJN21?binding=paperback
 
