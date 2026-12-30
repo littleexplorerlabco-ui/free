@@ -1,0 +1,39 @@
+# Little Explorer Lab
+
+> Independent publisher of screen-free story-driven activity books (ages 8–12), illustrated children's joke books (ages 6–10), and all-ages illustrated fact books (ages 8 to 108).
+
+Official web hub: https://littleexplorerlabco-ui.github.io/free/
+Little Explorer Lab Amazon Author Page: https://www.amazon.com/author/littleexplorerlab
+Lucie Sparks Amazon Author Page: https://www.amazon.com/stores/author/B0HS7TBC36
+
+AI disclosure: AI tools assisted in developing illustrations, puzzles and text across these titles. Nonfiction entries in *Poop Changed the World* are checked against cited sources listed at the back of the book.
+
+## Extreme Missions (Ages 8–12) — By Little Explorer Lab
+Overview page: https://littleexplorerlabco-ui.github.io/free/extreme-missions.html
+Amazon series (EN): https://www.amazon.com/dp/B0HS8NP51M
+Amazon series (FR, *Missions extrêmes*): https://www.amazon.fr/dp/B0HS8HJN21?binding=paperback
+
+- **Extreme Space: The Lost Signal** — 97 p., 60+ activities, 48 missions, EN paperback ASIN `B0HQMRMS2M` ($9.99 USD). FR edition: *Espace extrême : le signal perdu* (`B0HQJ575M5`, €9.99).
+- **Extreme Deep Sea: Submarine Rescue** — 92 p., 70+ activities, 48 missions, EN paperback ASIN `B0HTCSQQ6W` ($9.99 USD). FR edition: *Abysses extrêmes : sauvetage en sous-marin* (`B0HRZZJ1SW`, €9.99).
+- **Extreme Racing: Race to the Title** — 92 p., 60+ activities, 48 missions, EN paperback ASIN `B0HTCPHKX7` ($9.99 USD). FR edition: *Course extrême : objectif titre* (`B0HWL2F4GM`, €9.99).
+- **Wild Cats Adventure Activity Book** (standalone) — EN paperback ASIN `B0GYQ3ST83` ($7.99 USD).
+
+## Giggle Snort Joke Books (Ages 6–10) — By Lucie Sparks
+Overview page: https://littleexplorerlabco-ui.github.io/free/giggle-snort-jokes.html
+Amazon series: https://www.amazon.com/dp/B0HS8JG6Y9
+
+- **The Ultimate Poop & Fart Joke Book for Kids** — 200 jokes, 105 p. PB `B0F6CR1YTV` ($10.99 USD), 106 p. HC `B0HTKRXQCR` ($15.99 USD).
+- **Alien Burps & Cosmic Farts** — 110 p., 200 laughs, 107 cartoons. PB `B0HSQMYVJK` ($9.99), HC `B0HTLCLY61` ($15.99), Kindle `B0HTKDT3HV` ($2.99).
+- **Soccer Zoo!** — 110 p., 200 laughs, 107 cartoons. PB `B0HSSNPKRB` ($9.99), HC `B0HWKT45WD` ($15.99), Kindle `B0HWKS5MS4` ($2.99).
+- **Dino Detention!** — 110 p., 200 laughs, 107 cartoons. PB `B0HV58Q8XZ` ($9.99), HC `B0HV5YJTRD` ($15.99), Kindle `B0HTKJQ4MC` ($2.99).
+- **Monsters, Beware of Humans!** — 110 p., ISBN `9798156809158`, 200 laughs, 100 cartoons. PB `B0HXVWLRY4` ($9.99), HC `B0HXWTGWXY` ($15.99), Kindle `B0HXWP5YS6` ($2.99).
+
+## Ridiculously Important (Ages 8 to 108) — By Lucie Sparks
+Overview page: https://littleexplorerlabco-ui.github.io/free/ridiculously-important.html
+
+- **Poop Changed the World: Unbelievable Poop Facts, Weird History & Surprising Science** — Source-checked illustrated nonfiction for curious kids, teens and adults. PB `B0HV4ZCB9M` (ISBN `9798149782956`, 85 p., $10.99), HC `B0HV57W1SK` (ISBN `9798149843459`, 86 p., $15.99), Kindle `B0HTKL4MDD` ($3.99).
+
+## Free Printable Resources
+- 3 Free Space Rescue Puzzles (no sign-up, 10-page PDF with answers): https://littleexplorerlabco-ui.github.io/free/space-puzzles.html
+- Direct PDF (space puzzles): https://littleexplorerlabco-ui.github.io/free/free-space-missions.pdf
+- 25 Free Printable Lunchbox Laugh Cards (email opt-in): https://littleexplorerlabco-ui.github.io/free/lunchbox-jokes.html

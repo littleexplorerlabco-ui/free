@@ -1,0 +1,28 @@
+# Little Explorer Lab robots.txt
+# Note: search engines strictly read /robots.txt at the root of the domain.
+# If deploying a root repo (littleexplorerlabco-ui/littleexplorerlabco-ui.github.io),
+# copy this file there as well.
+
+User-agent: *
+Allow: /
+Disallow: /thanks.html
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://littleexplorerlabco-ui.github.io/free/sitemap.xml
